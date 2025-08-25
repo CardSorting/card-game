@@ -340,18 +340,24 @@ private struct EnhancedCardRevealView: View {
         }
         .onAppear {
             setupCardAnimations()
+            // Trigger animations immediately if revealProgress is already > 0
+            if revealProgress > 0 {
+                triggerRevealAnimations()
+            }
         }
         .onChange(of: revealProgress) { _, newValue in
             if newValue > 0 {
                 triggerRevealAnimations()
             }
         }
+        .onChange(of: cards) { _, _ in
+            setupCardAnimations()
+        }
     }
     
     private func setupCardAnimations() {
-        for card in cards {
-            cardAnimations[card.id] = CardAnimationState()
-        }
+        // Initialize cards as not revealed
+        cardsRevealed.removeAll()
     }
     
     private func triggerRevealAnimations() {
@@ -492,7 +498,7 @@ private struct EnhancedCardView: View {
     var body: some View {
         CardView(card: card)
             .scaleEffect(isRevealed ? 1.0 : 0.8)
-            .opacity(isRevealed ? 1.0 : 0.0)
+            .opacity(isRevealed ? 1.0 : 0.3) // Changed from 0.0 to 0.3 for debugging
             .rotation3DEffect(
                 .degrees(isRevealed ? 0 : 15),
                 axis: (x: 0, y: 1, z: 0)
