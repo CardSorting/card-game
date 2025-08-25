@@ -1,0 +1,88 @@
+{
+  "" : {
+    "diagnostics" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPackSimulator-master.dia",
+    "emit-module-dependencies" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPackSimulator-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPackSimulator-master-emit-module.dia",
+    "swift-dependencies" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPackSimulator-master.swiftdeps"
+  },
+  "/Users/bozoegg/Desktop/card-game/BoosterPackSimulator/BoosterPack.swift" : {
+    "const-values" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPack.swiftconstvalues",
+    "dependencies" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPack.d",
+    "diagnostics" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPack.dia",
+    "index-unit-output-path" : "/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPack.o",
+    "llvm-bc" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPack.bc",
+    "object" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPack.o",
+    "swift-dependencies" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPack.swiftdeps",
+    "swiftmodule" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPack~partial.swiftmodule"
+  },
+  "/Users/bozoegg/Desktop/card-game/BoosterPackSimulator/BoosterPackSimulatorApp.swift" : {
+    "const-values" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPackSimulatorApp.swiftconstvalues",
+    "dependencies" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPackSimulatorApp.d",
+    "diagnostics" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPackSimulatorApp.dia",
+    "index-unit-output-path" : "/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPackSimulatorApp.o",
+    "llvm-bc" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPackSimulatorApp.bc",
+    "object" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPackSimulatorApp.o",
+    "swift-dependencies" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPackSimulatorApp.swiftdeps",
+    "swiftmodule" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/BoosterPackSimulatorApp~partial.swiftmodule"
+  },
+  "/Users/bozoegg/Desktop/card-game/BoosterPackSimulator/Card.swift" : {
+    "const-values" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/Card.swiftconstvalues",
+    "dependencies" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/Card.d",
+    "diagnostics" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/Card.dia",
+    "index-unit-output-path" : "/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/Card.o",
+    "llvm-bc" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/Card.bc",
+    "object" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/Card.o",
+    "swift-dependencies" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/Card.swiftdeps",
+    "swiftmodule" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/Card~partial.swiftmodule"
+  },
+  "/Users/bozoegg/Desktop/card-game/BoosterPackSimulator/CardView.swift" : {
+    "const-values" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/CardView.swiftconstvalues",
+    "dependencies" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/CardView.d",
+    "diagnostics" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/CardView.dia",
+    "index-unit-output-path" : "/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/CardView.o",
+    "llvm-bc" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/CardView.bc",
+    "object" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/CardView.o",
+    "swift-dependencies" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/CardView.swiftdeps",
+    "swiftmodule" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/CardView~partial.swiftmodule"
+  },
+  "/Users/bozoegg/Desktop/card-game/BoosterPackSimulator/ContentView.swift" : {
+    "const-values" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/bozoegg/Desktop/card-game/BoosterPackSimulator/HapticManager.swift" : {
+    "const-values" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/HapticManager.swiftconstvalues",
+    "dependencies" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/HapticManager.d",
+    "diagnostics" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/HapticManager.dia",
+    "index-unit-output-path" : "/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/HapticManager.o",
+    "llvm-bc" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/HapticManager.bc",
+    "object" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/HapticManager.o",
+    "swift-dependencies" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/HapticManager.swiftdeps",
+    "swiftmodule" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/HapticManager~partial.swiftmodule"
+  },
+  "/Users/bozoegg/Desktop/card-game/BoosterPackSimulator/ModernButton.swift" : {
+    "const-values" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ModernButton.swiftconstvalues",
+    "dependencies" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ModernButton.d",
+    "diagnostics" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ModernButton.dia",
+    "index-unit-output-path" : "/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ModernButton.o",
+    "llvm-bc" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ModernButton.bc",
+    "object" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ModernButton.o",
+    "swift-dependencies" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ModernButton.swiftdeps",
+    "swiftmodule" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ModernButton~partial.swiftmodule"
+  },
+  "/Users/bozoegg/Desktop/card-game/BoosterPackSimulator/ParticleSystemView.swift" : {
+    "const-values" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ParticleSystemView.swiftconstvalues",
+    "dependencies" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ParticleSystemView.d",
+    "diagnostics" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ParticleSystemView.dia",
+    "index-unit-output-path" : "/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ParticleSystemView.o",
+    "llvm-bc" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ParticleSystemView.bc",
+    "object" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ParticleSystemView.o",
+    "swift-dependencies" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ParticleSystemView.swiftdeps",
+    "swiftmodule" : "/Users/bozoegg/Desktop/card-game/build/Build/Intermediates.noindex/BoosterPackSimulator.build/Debug-iphonesimulator/BoosterPackSimulator.build/Objects-normal/arm64/ParticleSystemView~partial.swiftmodule"
+  }
+}

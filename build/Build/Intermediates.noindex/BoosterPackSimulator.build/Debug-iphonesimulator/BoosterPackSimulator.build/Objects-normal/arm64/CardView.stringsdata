@@ -1,0 +1,80 @@
+{
+  "source": "/Users/bozoegg/Desktop/card-game/BoosterPackSimulator/CardView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Card: %@",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 47
+        }
+      },
+      {
+        "comment": "",
+        "key": "Tap to hide card details",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 48
+        }
+      },
+      {
+        "comment": "",
+        "key": "Tap to reveal card details",
+        "location": {
+          "startingColumn": 69,
+          "startingLine": 48
+        }
+      },
+      {
+        "comment": "",
+        "key": "MYSTERY",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 102
+        }
+      },
+      {
+        "comment": "",
+        "key": "TAP TO REVEAL",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 107
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 227
+        }
+      },
+      {
+        "comment": "",
+        "key": "/",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 231
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 235
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 14,
+          "startingLine": 255
+        }
+      }
+    ]
+  },
+  "version": 1
+}

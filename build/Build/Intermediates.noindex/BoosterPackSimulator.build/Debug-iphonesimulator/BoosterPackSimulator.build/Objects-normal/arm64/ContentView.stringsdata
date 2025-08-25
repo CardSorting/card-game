@@ -1,0 +1,48 @@
+{
+  "source": "/Users/bozoegg/Desktop/card-game/BoosterPackSimulator/ContentView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Booster Pack Simulator",
+        "location": {
+          "startingColumn": 14,
+          "startingLine": 54
+        }
+      },
+      {
+        "comment": "",
+        "key": "MYSTERY PACK",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 212
+        }
+      },
+      {
+        "comment": "",
+        "key": "✨ RARE CARDS INSIDE ✨",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 218
+        }
+      },
+      {
+        "comment": "",
+        "key": "🎉 Congratulations! 🎉",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 375
+        }
+      },
+      {
+        "comment": "",
+        "key": "You discovered amazing cards!",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 388
+        }
+      }
+    ]
+  },
+  "version": 1
+}

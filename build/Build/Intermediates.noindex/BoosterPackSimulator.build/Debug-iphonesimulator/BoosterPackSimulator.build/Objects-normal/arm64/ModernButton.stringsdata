@@ -1,0 +1,24 @@
+{
+  "source": "/Users/bozoegg/Desktop/card-game/BoosterPackSimulator/ModernButton.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Button is disabled",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 97
+        }
+      },
+      {
+        "comment": "",
+        "key": "Double tap to %@",
+        "location": {
+          "startingColumn": 64,
+          "startingLine": 97
+        }
+      }
+    ]
+  },
+  "version": 1
+}
