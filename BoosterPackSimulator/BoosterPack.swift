@@ -53,6 +53,36 @@ class BoosterPackViewModel: ObservableObject {
         flowState == .readyToOpen
     }
     
+    var highestRarity: Card.Rarity {
+        cards.max(by: { $0.rarity.weight < $1.rarity.weight })?.rarity ?? .common
+    }
+    
+    var packRarityText: String {
+        switch highestRarity {
+        case .common:
+            return "✨ COMMON CARDS INSIDE ✨"
+        case .uncommon:
+            return "✨ UNCOMMON CARDS INSIDE ✨"
+        case .rare:
+            return "✨ RARE CARDS INSIDE ✨"
+        case .mythic:
+            return "✨ MYTHIC CARDS INSIDE ✨"
+        }
+    }
+    
+    var celebrationMessage: String {
+        switch highestRarity {
+        case .common:
+            return "You found some basic cards!"
+        case .uncommon:
+            return "You discovered uncommon treasures!"
+        case .rare:
+            return "You discovered amazing rare cards!"
+        case .mythic:
+            return "You discovered legendary mythic cards!"
+        }
+    }
+    
     // MARK: - Public Methods
     func generateNewPack() {
         guard canGeneratePack else { return }

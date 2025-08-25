@@ -14,7 +14,8 @@ struct ContentView: View {
                     EnhancedCardRevealView(
                         cards: viewModel.cards,
                         revealProgress: viewModel.cardRevealProgress,
-                        showRarityBurst: viewModel.showRarityBurst
+                        showRarityBurst: viewModel.showRarityBurst,
+                        viewModel: viewModel
                     ) {
                         viewModel.resetPack()
                     }
@@ -68,7 +69,8 @@ private struct PackInteractionView: View {
                 scale: viewModel.packScale,
                 rotation: viewModel.packRotation,
                 isGlowing: viewModel.packGlow,
-                isAnimating: viewModel.animatePackOpen
+                isAnimating: viewModel.animatePackOpen,
+                viewModel: viewModel
             ) {
                 if viewModel.canOpenPack {
                     viewModel.openPack()
@@ -96,6 +98,7 @@ private struct PackView: View {
     let rotation: Double
     let isGlowing: Bool
     let isAnimating: Bool
+    let viewModel: BoosterPackViewModel
     let onTap: () -> Void
     
     private let packWidth: CGFloat = 260
@@ -113,7 +116,7 @@ private struct PackView: View {
             PackBody()
             
             // Pack content
-            PackContent(isAnimating: isAnimating)
+            PackContent(isAnimating: isAnimating, viewModel: viewModel)
         }
         .frame(width: packWidth, height: packHeight)
         .scaleEffect(scale)
@@ -180,11 +183,12 @@ private struct PackBody: View {
 // MARK: - Pack Content
 private struct PackContent: View {
     let isAnimating: Bool
+    let viewModel: BoosterPackViewModel
     
     var body: some View {
         VStack(spacing: 16) {
             PackIcon()
-            PackText()
+            PackText(viewModel: viewModel)
         }
         .opacity(isAnimating ? 0 : 1)
         .scaleEffect(isAnimating ? 0.8 : 1.0)
@@ -207,6 +211,8 @@ private struct PackIcon: View {
 }
 
 private struct PackText: View {
+    let viewModel: BoosterPackViewModel
+    
     var body: some View {
         VStack(spacing: 8) {
             Text("MYSTERY PACK")
@@ -215,10 +221,23 @@ private struct PackText: View {
                 .shadow(color: .black.opacity(0.8), radius: 2)
                 .tracking(2)
             
-            Text("✨ RARE CARDS INSIDE ✨")
+            Text(viewModel.packRarityText)
                 .font(.system(.caption, design: .rounded, weight: .semibold))
-                .foregroundStyle(.yellow.opacity(0.9))
+                .foregroundStyle(rarityColor.opacity(0.9))
                 .tracking(1)
+        }
+    }
+    
+    private var rarityColor: Color {
+        switch viewModel.highestRarity {
+        case .common:
+            return .gray
+        case .uncommon:
+            return .green
+        case .rare:
+            return .yellow
+        case .mythic:
+            return .orange
         }
     }
 }
@@ -289,6 +308,7 @@ private struct EnhancedCardRevealView: View {
     let cards: [Card]
     let revealProgress: CGFloat
     let showRarityBurst: Bool
+    let viewModel: BoosterPackViewModel
     let onReset: () -> Void
     
     @State private var cardAnimations: [UUID: CardAnimationState] = [:]
@@ -299,7 +319,8 @@ private struct EnhancedCardRevealView: View {
         VStack(spacing: 30) {
             EnhancedCelebrationHeader(
                 revealProgress: revealProgress,
-                textOpacity: textOpacity
+                textOpacity: textOpacity,
+                viewModel: viewModel
             )
             
             EnhancedCardDisplayArea(
@@ -369,6 +390,7 @@ struct CardAnimationState {
 private struct EnhancedCelebrationHeader: View {
     let revealProgress: CGFloat
     let textOpacity: CGFloat
+    let viewModel: BoosterPackViewModel
     
     var body: some View {
         VStack(spacing: 16) {
@@ -385,7 +407,7 @@ private struct EnhancedCelebrationHeader: View {
                 .opacity(textOpacity)
                 .animation(.spring(response: 0.6, dampingFraction: 0.8).delay(0.3), value: revealProgress)
             
-            Text("You discovered amazing cards!")
+            Text(viewModel.celebrationMessage)
                 .font(.system(.headline, design: .rounded, weight: .medium))
                 .foregroundColor(.secondary)
                 .opacity(textOpacity)
