@@ -314,6 +314,7 @@ private struct EnhancedCardRevealView: View {
     @State private var cardAnimations: [UUID: CardAnimationState] = [:]
     @State private var celebrationScale: CGFloat = 0
     @State private var textOpacity: CGFloat = 0
+    @State private var cardsRevealed: Set<UUID> = []
     
     var body: some View {
         VStack(spacing: 30) {
@@ -328,7 +329,8 @@ private struct EnhancedCardRevealView: View {
                 revealProgress: revealProgress,
                 showRarityBurst: showRarityBurst,
                 cardAnimations: cardAnimations,
-                celebrationScale: celebrationScale
+                celebrationScale: celebrationScale,
+                cardsRevealed: cardsRevealed
             )
             
             EnhancedResetButton(
@@ -367,11 +369,7 @@ private struct EnhancedCardRevealView: View {
             let delay = 0.3 + Double(index) * 0.2
             
             DispatchQueue.main.asyncAfter(deadline: .now() + delay) {
-                withAnimation(.spring(response: 0.8, dampingFraction: 0.7)) {
-                    cardAnimations[card.id]?.isRevealed = true
-                    cardAnimations[card.id]?.scale = 1.0
-                    cardAnimations[card.id]?.opacity = 1.0
-                }
+                cardsRevealed.insert(card.id)
             }
         }
     }
@@ -423,6 +421,7 @@ private struct EnhancedCardDisplayArea: View {
     let showRarityBurst: Bool
     let cardAnimations: [UUID: CardAnimationState]
     let celebrationScale: CGFloat
+    let cardsRevealed: Set<UUID>
     
     var body: some View {
         ZStack {
@@ -439,7 +438,7 @@ private struct EnhancedCardDisplayArea: View {
                 ForEach(cards) { card in
                     EnhancedCardView(
                         card: card,
-                        animationState: cardAnimations[card.id] ?? CardAnimationState()
+                        isRevealed: cardsRevealed.contains(card.id)
                     )
                 }
             }
@@ -488,23 +487,24 @@ private struct EnhancedRarityBurstEffect: View {
 // MARK: - Enhanced Card View
 private struct EnhancedCardView: View {
     let card: Card
-    let animationState: CardAnimationState
+    let isRevealed: Bool
     
     var body: some View {
         CardView(card: card)
-            .scaleEffect(animationState.scale)
-            .opacity(animationState.opacity)
+            .scaleEffect(isRevealed ? 1.0 : 0.8)
+            .opacity(isRevealed ? 1.0 : 0.0)
             .rotation3DEffect(
-                .degrees(animationState.rotation),
+                .degrees(isRevealed ? 0 : 15),
                 axis: (x: 0, y: 1, z: 0)
             )
-            .offset(animationState.offset)
+            .offset(y: isRevealed ? 0 : 20)
             .shadow(
                 color: card.rarity.color.opacity(0.6),
-                radius: animationState.isRevealed ? 20 : 10,
+                radius: isRevealed ? 20 : 10,
                 x: 0,
-                y: animationState.isRevealed ? 10 : 5
+                y: isRevealed ? 10 : 5
             )
+            .animation(.spring(response: 0.8, dampingFraction: 0.7), value: isRevealed)
     }
 }
 
