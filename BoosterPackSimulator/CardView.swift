@@ -6,9 +6,9 @@ struct CardView: View {
     @State private var dragOffset = CGSize.zero
     @State private var rotationAmount: Double = 0
     
-    private let cardWidth: CGFloat = 160
-    private let cardHeight: CGFloat = 220
-    private let cornerRadius: CGFloat = 16
+    private let cardWidth: CGFloat = 340
+    private let cardHeight: CGFloat = 480
+    private let cornerRadius: CGFloat = 24
     
     var body: some View {
         ZStack {
@@ -24,7 +24,8 @@ struct CardView: View {
         .rotation3DEffect(.degrees(rotationAmount), axis: (x: 0, y: 1, z: 0))
         .offset(dragOffset)
         .scaleEffect(dragOffset == .zero ? 1 : 0.95)
-        .shadow(color: .black.opacity(0.3), radius: 8, x: 0, y: 4)
+        .shadow(color: card.rarity.color.opacity(0.4), radius: 15, x: 0, y: 8)
+        .shadow(color: .black.opacity(0.2), radius: 25, x: 0, y: 12)
         .onTapGesture {
             performFlipAnimation()
         }
@@ -89,36 +90,36 @@ struct CardBackView: View {
                         )
                 )
             
-            VStack(spacing: 20) {
+            VStack(spacing: 32) {
                 Spacer()
                 
                 Image(systemName: "sparkles")
-                    .font(.system(size: 40, weight: .light))
-                    .foregroundStyle(.white.opacity(0.9))
-                    .shadow(color: .black.opacity(0.3), radius: 2)
+                    .font(.system(size: 60, weight: .ultraLight))
+                    .foregroundStyle(.white.opacity(0.95))
+                    .shadow(color: .yellow.opacity(0.4), radius: 8)
                 
-                VStack(spacing: 8) {
+                VStack(spacing: 12) {
                     Text("MYSTERY")
-                        .font(.system(.caption, design: .rounded, weight: .bold))
-                        .foregroundStyle(.white.opacity(0.9))
-                        .tracking(2)
+                        .font(.system(.largeTitle, design: .rounded, weight: .black))
+                        .foregroundStyle(.white.opacity(0.95))
+                        .tracking(4)
                     
                     Text("TAP TO REVEAL")
-                        .font(.system(.caption2, design: .rounded, weight: .medium))
-                        .foregroundStyle(.white.opacity(0.7))
-                        .tracking(1)
+                        .font(.system(.title3, design: .rounded, weight: .semibold))
+                        .foregroundStyle(.white.opacity(0.8))
+                        .tracking(2)
                 }
                 
                 Spacer()
             }
-            .padding(20)
+            .padding(28)
         }
     }
 }
 
 struct CardFrontView: View {
     let card: Card
-    private let cornerRadius: CGFloat = 16
+    private let cornerRadius: CGFloat = 24
     
     var body: some View {
         ZStack {
@@ -136,10 +137,10 @@ struct CardFrontView: View {
                 )
                 .overlay(
                     RoundedRectangle(cornerRadius: cornerRadius)
-                        .stroke(card.rarity.color, lineWidth: 3)
+                        .stroke(card.rarity.color, lineWidth: 4)
                 )
             
-            VStack(spacing: 12) {
+            VStack(spacing: 24) {
                 CardHeaderView(card: card)
                 CardTypeAndRarityView(card: card)
                 
@@ -153,7 +154,7 @@ struct CardFrontView: View {
                     CardStatsView(card: card)
                 }
             }
-            .padding(16)
+            .padding(32)
         }
     }
 }
@@ -165,10 +166,11 @@ struct CardHeaderView: View {
         HStack(alignment: .top) {
             VStack(alignment: .leading, spacing: 4) {
                 Text(card.name)
-                    .font(.system(.headline, design: .rounded, weight: .bold))
+                    .font(.system(.largeTitle, design: .rounded, weight: .black))
                     .foregroundStyle(.white)
-                    .shadow(color: .black.opacity(0.5), radius: 1)
+                    .shadow(color: .black.opacity(0.7), radius: 2)
                     .lineLimit(2)
+                    .minimumScaleFactor(0.8)
             }
             
             Spacer()
@@ -184,7 +186,7 @@ struct CardTypeAndRarityView: View {
     var body: some View {
         HStack {
             Text(card.type.rawValue)
-                .font(.system(.caption, design: .rounded, weight: .medium))
+                .font(.system(.title3, design: .rounded, weight: .semibold))
                 .foregroundStyle(.white.opacity(0.9))
             
             Spacer()
@@ -199,12 +201,18 @@ struct CardDescriptionView: View {
     
     var body: some View {
         Text(card.description)
-            .font(.system(.caption, design: .rounded, weight: .medium))
+            .font(.system(.title3, design: .rounded, weight: .medium))
             .foregroundStyle(.white)
             .multilineTextAlignment(.center)
-            .lineLimit(4)
-            .shadow(color: .black.opacity(0.3), radius: 1)
-            .padding(.horizontal, 8)
+            .lineLimit(6)
+            .shadow(color: .black.opacity(0.5), radius: 2)
+            .padding(.horizontal, 16)
+            .padding(.vertical, 12)
+            .background(
+                RoundedRectangle(cornerRadius: 12)
+                    .fill(.black.opacity(0.3))
+                    .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 12))
+            )
     }
 }
 
@@ -217,23 +225,23 @@ struct CardStatsView: View {
             
             HStack(spacing: 4) {
                 Text("\(card.power)")
-                    .font(.system(.title2, design: .rounded, weight: .bold))
+                    .font(.system(.largeTitle, design: .rounded, weight: .black))
                     .foregroundStyle(.white)
                 
                 Text("/")
-                    .font(.system(.title2, design: .rounded, weight: .medium))
+                    .font(.system(.largeTitle, design: .rounded, weight: .medium))
                     .foregroundStyle(.white.opacity(0.8))
                 
                 Text("\(card.toughness)")
-                    .font(.system(.title2, design: .rounded, weight: .bold))
+                    .font(.system(.largeTitle, design: .rounded, weight: .black))
                     .foregroundStyle(.white)
             }
-            .padding(.horizontal, 12)
-            .padding(.vertical, 6)
+            .padding(.horizontal, 20)
+            .padding(.vertical, 10)
             .background(
-                RoundedRectangle(cornerRadius: 8)
-                    .fill(.black.opacity(0.7))
-                    .stroke(.white.opacity(0.3), lineWidth: 1)
+                RoundedRectangle(cornerRadius: 12)
+                    .fill(.black.opacity(0.8))
+                    .stroke(.white.opacity(0.4), lineWidth: 2)
             )
             .shadow(color: .black.opacity(0.3), radius: 2)
         }
@@ -245,15 +253,15 @@ struct ManaCostView: View {
     
     var body: some View {
         Text("\(cost)")
-            .font(.system(.title2, design: .rounded, weight: .bold))
+            .font(.system(.largeTitle, design: .rounded, weight: .black))
             .foregroundStyle(.white)
-            .frame(width: 32, height: 32)
+            .frame(width: 56, height: 56)
             .background(
                 Circle()
-                    .fill(.black.opacity(0.8))
-                    .stroke(.white.opacity(0.5), lineWidth: 2)
+                    .fill(.black.opacity(0.9))
+                    .stroke(.white.opacity(0.6), lineWidth: 2)
             )
-            .shadow(color: .black.opacity(0.4), radius: 2)
+            .shadow(color: .black.opacity(0.6), radius: 4)
     }
 }
 
@@ -262,14 +270,14 @@ struct RarityBadge: View {
     
     var body: some View {
         Text(rarity.rawValue.uppercased())
-            .font(.system(.caption2, design: .rounded, weight: .bold))
+            .font(.system(.body, design: .rounded, weight: .black))
             .foregroundStyle(rarity.color)
-            .padding(.horizontal, 8)
-            .padding(.vertical, 3)
+            .padding(.horizontal, 12)
+            .padding(.vertical, 6)
             .background(
                 Capsule()
-                    .fill(.white.opacity(0.9))
-                    .stroke(rarity.color.opacity(0.5), lineWidth: 1)
+                    .fill(.white.opacity(0.95))
+                    .stroke(rarity.color.opacity(0.7), lineWidth: 2)
             )
             .shadow(color: rarity.color.opacity(0.3), radius: 2)
     }

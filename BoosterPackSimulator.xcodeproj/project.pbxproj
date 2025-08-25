@@ -12,6 +12,9 @@
 		A1234567890123456789012E /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1234567890123456789012F /* Card.swift */; };
 		A1234567890123456789012G /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1234567890123456789012H /* CardView.swift */; };
 		A1234567890123456789012I /* BoosterPack.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1234567890123456789012J /* BoosterPack.swift */; };
+		A1234567890123456789012Y /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1234567890123456789012Z /* HapticManager.swift */; };
+		A123456789012345678901230 /* ModernButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A123456789012345678901231 /* ModernButton.swift */; };
+		A123456789012345678901232 /* ParticleSystemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A123456789012345678901233 /* ParticleSystemView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -21,6 +24,9 @@
 		A1234567890123456789012F /* Card.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
 		A1234567890123456789012H /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
 		A1234567890123456789012J /* BoosterPack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoosterPack.swift; sourceTree = "<group>"; };
+		A1234567890123456789012Z /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		A123456789012345678901231 /* ModernButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModernButton.swift; sourceTree = "<group>"; };
+		A123456789012345678901233 /* ParticleSystemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParticleSystemView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -42,6 +48,9 @@
 				A1234567890123456789012F /* Card.swift */,
 				A1234567890123456789012H /* CardView.swift */,
 				A1234567890123456789012J /* BoosterPack.swift */,
+				A1234567890123456789012Z /* HapticManager.swift */,
+				A123456789012345678901231 /* ModernButton.swift */,
+				A123456789012345678901233 /* ParticleSystemView.swift */,
 			);
 			path = BoosterPackSimulator;
 			sourceTree = "<group>";
@@ -124,6 +133,9 @@
 				A1234567890123456789012E /* Card.swift in Sources */,
 				A1234567890123456789012G /* CardView.swift in Sources */,
 				A1234567890123456789012I /* BoosterPack.swift in Sources */,
+				A1234567890123456789012Y /* HapticManager.swift in Sources */,
+				A123456789012345678901230 /* ModernButton.swift in Sources */,
+				A123456789012345678901232 /* ParticleSystemView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
